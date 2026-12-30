@@ -20,7 +20,7 @@ Es una versión experimental.
 
 ## Requisitos
 
-- Root con Magisk.
+- Root con Magisk, KernelSU o APatch.
 - Android 10 o superior.
 - Un kernel que permita controlar el procesador. El instalador lo comprueba y se detiene si no es compatible.
 
@@ -29,7 +29,7 @@ No se puede usar a la vez que Selene GameBoost.
 ## Instalación
 
 1. Descarga el archivo .zip y no lo descomprimas.
-2. En Magisk, entra a Módulos y elige instalar desde el almacenamiento.
+2. En Magisk u otra app de root, entra a Módulos y elige instalar desde el almacenamiento.
 3. Selecciona el archivo y reinicia el teléfono.
 4. Espera un minuto y toca **Acción** en el módulo para ver si el servicio está activo.
 
@@ -50,7 +50,7 @@ El archivo está en `/data/adb/gameboost/config.conf`. Ahí se cambian el mínim
 - No desbloquea FPS. Para eso está [Kamaleón FPS](https://github.com/martin28jb-bit/kamaleon-fps).
 - El resultado depende del teléfono y del juego.
 
-Para quitarlo, desinstálalo desde Magisk y reinicia. Los ajustes vuelven a su valor original.
+Para quitarlo, desinstálalo desde tu app de root y reinicia. Los ajustes vuelven a su valor original.
 
 ## Contenido del repositorio
 
